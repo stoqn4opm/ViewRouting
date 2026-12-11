@@ -68,7 +68,7 @@ private struct RouteRecord: Executable {
 ///
 /// Make an instance of it and start adding tasks with the `add`
 /// function to execute then one after the other in order.
-private actor SerialTasks<Success> {
+private actor SerialTasks<Success: Sendable> {
     private var previousTask: Task<Success, Error>?
 
     func add(block: @Sendable @escaping () async throws -> Success) async throws -> Success {

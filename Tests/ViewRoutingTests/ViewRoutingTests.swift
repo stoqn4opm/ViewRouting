@@ -1,5 +1,5 @@
 import XCTest
-@testable 
+@testable import ViewRouting
 
 final class ViewRoutingTests: XCTestCase {
     func testExample() throws {
